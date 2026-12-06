@@ -2,7 +2,9 @@
   "required": true,
   "package": "net.wimods.freecam.gametest.mixin",
   "compatibilityLevel": "JAVA_25",
-  "client": [],
+  "client": [
+    "MouseHandlerMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
